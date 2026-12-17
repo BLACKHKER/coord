@@ -7,9 +7,6 @@
 .idea/*
 .idea/**/workspace.xml
 
-# test flolder
-test/
-
 # csv file
 **/*.csv
 
